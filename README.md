@@ -24,7 +24,19 @@ The project explores mechanical design, CAD modelling,
 
 ## Bill of Materials
 
-See [BOM.csv](BOM.csv).
+| **Component**                      | **Quantity**                   | **Source / Link**                                                                                                                                                 |
+| ---------------------------------- | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Microzone 6C6 receiver (MC6C)      | 1                              | [Microzone](http://www.microzone.cn/en)                                                                                                                           |
+| Silver Spark motors                | 2                              | [FingerTech Silver Spark 16mm Gearmotor](https://www.fingertechrobotics.com/proddetail.php?prod=ft-Sspark16)                                                      |
+| Mini ESCs (tinyESC)                | 2                              | [FingerTech tinyESC v3](https://www.fingertechrobotics.com/proddetail.php?prod=ft-tinyESCv3)                                                                      |
+| XT30 connectors                    | 1 pack                         | [XT30 Connectors (AliExpress)](https://www.aliexpress.com/w/wholesale-xt30-connectors.html)                                                                       |
+| Gaoneng 350 mAh 3S 11.4V batteries | 2                              | [Gaoneng GNB LiHV 3S 11.4V 350mAh XT30](https://www.google.com/search?q=https://www.gaoneng.shop/products/gaoneng-gnb-lihv-3s-11-4v-350mah-70c-xt30-lipo-battery) |
+| Nylon hubs                         | 2                              | [FingerTech Lightweight Twist Hubs](https://www.fingertechrobotics.com/proddetail.php?prod=ft-twist-hubs-LW)                                                      |
+| Foam wheels (0.75" × 1.25")        | 2                              | [FingerTech Foam Wheels](https://www.fingertechrobotics.com/proddetail.php?prod=ft-foam-wheels)                                                                   |
+| M3/M4 flat-head screws and nuts    | 1 mixed pack, 500 pieces total | Unknown                                                                                                                                                           |
+| 2-56 button-head screws            | 1 pack, 100 pieces             | Unknown                                                                                                                                                           |
+
+&#x20;here
 
 ## Development Journal
 
