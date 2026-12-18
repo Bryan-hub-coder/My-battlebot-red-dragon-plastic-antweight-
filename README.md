@@ -20,7 +20,7 @@ The project explores mechanical design, CAD modelling,
 
 ## Project Images
 
-Add photographs and screenshots to the Images folder.
+
 
 ## Bill of Materials
 
